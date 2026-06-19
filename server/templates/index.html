@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Virtual Try-On</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>" />
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="heading">
+      <h1>Virtual Try-On</h1>
+      <p>Face a light source, align your face, and tuck your hair behind your ears.</p>
+    </div>
+
+    <div id="canvas-wrapper">
+      <video id="video" playsinline autoplay muted></video>
+      <canvas id="canvas"></canvas>
+      <div id="detection-status">Loading camera...</div>
+    </div>
+
+    <div id="controls">
+      <div id="mode-selector">
+        <button class="mode-btn active" data-mode="necklace">Necklaces</button>
+        <button class="mode-btn" data-mode="earrings">Earrings</button>
+      </div>
+
+      <div id="product-selector"></div>
+
+      <div id="action-row">
+        <button id="start-btn" class="btn-primary">Start Try-On</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
